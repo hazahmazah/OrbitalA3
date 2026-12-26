@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- transport & injection hardening (verified live in the Sentinel panel) -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; connect-src 'self' https://api.allorigins.win https://corsproxy.io https://r.jina.ai https://api.open-meteo.com https://dns.google https://api.open-notify.org https://cdn.jsdelivr.net https://api.github.com https://ntfy.sh; object-src 'none'; base-uri 'none'; form-action 'self'; manifest-src 'self'; media-src 'none'; child-src 'none'; worker-src 'self'; upgrade-insecure-requests"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#04070c" />
+    <meta name="description" content="OrbitalA3 Defensive Infrastructure — a unified national shield against cyber war, advanced-technology conflict and robotic-intelligence threats." />
+    <!-- typefaces are inlined in the bundle — zero external font origins -->
+    <title>OrbitalA3 — Defensive Infrastructure</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
